@@ -1,8 +1,7 @@
 # Installing on the MK15 tablet
 
-Two routes to the same app with an icon on the home screen. Both run identical code - the
-APK is a WebView around the very same `web/` directory the site deploys, copied in at build
-time, so there is no second implementation to keep in step.
+Two routes to an app with an icon on the home screen. The Analyse screen is the same in
+both. The Camera screen, which shows the drone's video, is only in the Android app.
 
 | | Install from the browser | APK |
 |---|---|---|
@@ -28,7 +27,7 @@ One link, and it never changes:
 
 **https://github.com/abyyworld/Drone-visualisation-training/releases/latest/download/drone-inspection.apk**
 
-That is the newest build, rebuilt on every push to `main`, served as the `.apk` itself
+That is the newest build, rebuilt when the app changes, served as the `.apk` itself
 rather than as a zip to unpack. The same link is on the front page of the README.
 
 (There is also an Actions artifact per build, under **Actions** -> **Build Android APK** ->
@@ -55,8 +54,8 @@ So out of the box, with no key and no connection:
   flame and smoke regions on the same frames. A recording carries on when you switch to the
   flight software or the screen times out: a line appears in the notification shade for as
   long as it is running, and tapping it comes straight back
-- **Analyse** finds all of that in photographs and video, gives a floor on how many people
-  are in each frame, and produces the report
+- **Analyse** finds all of that in photographs and video, gives a rough guess of how many
+  people are in each frame, and produces the report
 
 Flame and smoke are marked as candidates rather than findings, because they are computed
 from colour and from how a region behaves over time rather than by a trained model. A region
@@ -179,7 +178,7 @@ and arriving with no signal gives an app that opens and then cannot analyse anyt
 background and it is live next launch. Nothing to reinstall. To force it: Android
 **Settings -> Apps -> Drone Inspection -> Storage -> Clear cache**, then reopen on WiFi.
 
-**APK:** download the newer one from Actions and install it over the top. If Android refuses
+**APK:** download the newer one from the link above and install it over the top. If Android refuses
 because the signature differs, uninstall first - see Signing above for how to stop that
 happening again.
 

@@ -1,0 +1,13 @@
+{
+ "model": "wildfire-640.onnx",
+ "confidence_threshold": 0.25,
+ "clip": "demo/assets/wildfire_demo.mp4",
+ "frames": 500,
+ "frames_with_fire": 424,
+ "of_those_marked_fire": 205,
+ "first_fire_frame_s": 3.04,
+ "first_marked_s": 7.76,
+ "frames_with_smoke": 424,
+ "of_those_marked_smoke": 0,
+ "frames_marked_without_fire": 0
+}
