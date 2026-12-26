@@ -19,7 +19,9 @@ INPUT
     the tablet sees about four frames a second, and scoring all thirty would credit it with
     looks it never gets.
 """
-import argparse, json, pathlib, sys
+import argparse
+import pathlib
+import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))

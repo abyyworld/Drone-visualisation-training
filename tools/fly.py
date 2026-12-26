@@ -34,7 +34,11 @@ WHY THE PERIOD MOVES THE CAMERA
 
 Writes device.json for device.mjs to run the real tracker over.
 """
-import argparse, json, math, os, pathlib, sys
+import argparse
+import json
+import os
+import pathlib
+import sys
 import numpy as np
 import onnxruntime as ort
 from PIL import Image
@@ -159,7 +163,6 @@ def main():
 
     load(args.model)
     columns, rows = (int(v) for v in args.grid.lower().split("x"))
-    tiles = columns * rows
     if not args.cycles:
         args.cycles = max(2, round(args.seconds * 1000 / args.period))
     # The ground speeds below are per 250 ms, the cadence they were chosen at. A model with a

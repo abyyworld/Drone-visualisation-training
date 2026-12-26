@@ -19,7 +19,9 @@ WHY THE SOURCE COLUMN IS NOT COLLAPSED
     Neither column is coverage. A picture with nothing marked has not been cleared of
     anything; it failed to meet a threshold.
 """
-import argparse, collections, sys
+import argparse
+import collections
+import sys
 import numpy as np
 import onnxruntime as ort
 from PIL import Image

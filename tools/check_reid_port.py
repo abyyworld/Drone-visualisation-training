@@ -11,7 +11,10 @@ footage is about a mechanism the app does not have.
 So: the same random crops through both, compared bin by bin. A port that drifts fails here
 rather than quietly reporting a better count than the tablet can achieve.
 """
-import json, pathlib, subprocess, sys
+import json
+import pathlib
+import subprocess
+import sys
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent

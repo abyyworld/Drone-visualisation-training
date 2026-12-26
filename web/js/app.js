@@ -380,8 +380,8 @@ function renderPeopleCount(stats) {
   const caveat = document.createElement('span');
   caveat.className = 'live__caveat';
   caveat.textContent =
-    'A floor: the people the detector could resolve. Small, distant or overlapping ones '
-    + 'are missed.';
+    'A rough guess. Small, distant or overlapping people are missed, and some people '
+    + 'are counted twice.';
   el['live-count-readout'].appendChild(caveat);
 }
 
@@ -1375,7 +1375,7 @@ function renderSummary() {
       'Summed per image, so anyone appearing in several is counted several times. It is what '
       + 'the on-device detector found, which is fewer than the people there: anyone small, '
       + 'distant, overlapping someone else or turned away is missed, and more are missed the '
-      + 'higher the camera was. A floor, not a measurement.';
+      + 'higher the camera was. A rough guess, not a measurement.';
     note.appendChild(caveat);
     el.summary.appendChild(note);
   }

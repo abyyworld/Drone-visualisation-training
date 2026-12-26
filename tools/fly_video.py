@@ -25,7 +25,13 @@ ANNOTATION FORMAT (VisDrone MOT)
     frame, target_id, x, y, w, h, score, category, truncation, occlusion
     Categories 1 and 2 are pedestrian and people, which is what the app keeps.
 """
-import argparse, collections, json, math, pathlib, sys, time
+import argparse
+import collections
+import json
+import math
+import pathlib
+import sys
+import time
 import numpy as np
 import onnxruntime as ort
 from PIL import Image

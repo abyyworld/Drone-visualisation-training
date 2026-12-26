@@ -256,7 +256,7 @@ jobs:
               spec = [n for n in names if n.startswith("assets/www/models/person-")
                       and n.endswith(".json")]
               if not weights or not spec:
-                  sys.exit(f"No people model in the old build: weights {weights}, spec {spec}")
+                  sys.exit(f"The old build has the people model missing: weights {weights}, spec {spec}")
               print(f"Old build, people model present: {sorted(weights + spec)}")
 
           # sw.js is excluded on purpose - inside the APK every file it would cache is

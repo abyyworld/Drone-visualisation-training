@@ -15,7 +15,10 @@ WHY INTERLEAVED, AND WHY IN ONE RUN
     is a RATIO, which is the only part that carries to the tablet: the MK15's absolute
     milliseconds are its own and are measured on the device.
 """
-import argparse, pathlib, statistics, time
+import argparse
+import pathlib
+import statistics
+import time
 import numpy as np
 import onnxruntime as ort
 
