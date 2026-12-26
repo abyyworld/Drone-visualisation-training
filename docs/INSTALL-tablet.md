@@ -86,8 +86,11 @@ WebView** and **Chrome** from the Play Store, then reopen it.
 
 With no signing key configured, CI builds a **debug** APK. It installs and runs normally.
 The catch is upgrades: Android only replaces an app with one signed by the same key, so a
-debug APK from a later build may have to be uninstalled first (which loses nothing - the app
-stores no data).
+debug APK from a later build has to wait until the older one is uninstalled.
+
+**Copy your flights off the tablet before you uninstall.** Uninstalling clears the settings,
+and on Android 10 or newer it also deletes every recording, because they are kept in the
+app's own folder.
 
 To get in-place upgrades, create a key once and give it to the repository:
 
@@ -179,8 +182,8 @@ background and it is live next launch. Nothing to reinstall. To force it: Androi
 **Settings -> Apps -> Drone Inspection -> Storage -> Clear cache**, then reopen on WiFi.
 
 **APK:** download the newer one from the link above and install it over the top. If Android refuses
-because the signature differs, uninstall first - see Signing above for how to stop that
-happening again.
+because the signature differs, copy your flights off the tablet, then uninstall the old one.
+Uninstalling can delete them. See Signing above for how to stop that happening again.
 
 ---
 

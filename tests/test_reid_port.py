@@ -22,6 +22,10 @@ ROOT = Path(__file__).resolve().parent.parent
 def test_python_signature_matches_the_app():
     if not (ROOT / "tools" / "check_reid_port.py").exists():
         pytest.skip("the port check is absent")
+    # tools/fly_video.py imports these. The job without them would report a mismatch that
+    # is only a missing package.
+    pytest.importorskip("onnxruntime")
+    pytest.importorskip("PIL")
     result = subprocess.run([sys.executable, "tools/check_reid_port.py"],
                             cwd=ROOT, capture_output=True, text=True)
     assert result.returncode == 0, (

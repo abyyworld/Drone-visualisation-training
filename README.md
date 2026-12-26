@@ -15,7 +15,7 @@ These tests ran on a computer, not on a tablet.
 
 ## Run it
 
-**Android tablet or drone controller:** [download the app](https://github.com/abyyworld/Drone-visualisation-training/releases/latest/download/drone-inspection.apk) (117 MB, Android 7 or newer). Open it on the tablet and allow the install when Android asks. Then:
+**Android tablet or drone controller:** [download the app](https://github.com/abyyworld/Drone-visualisation-training/releases/latest/download/drone-inspection.apk) (117 MB, Android 7 or newer). Open it on the tablet and allow the install when Android asks. If you already have an older version, copy your flights off the tablet and uninstall it first: uninstalling can delete them. Then:
 
 1. Tap **Camera**, then **Settings**.
 2. Type in your controller's video address.

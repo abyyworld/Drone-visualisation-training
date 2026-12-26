@@ -157,9 +157,10 @@ scan. The trained model runs on photos and videos you upload, with **Inspection 
 
 ### What a flight leaves behind
 
-Press record and three kinds of file land in the app's own Movies directory, all named after
-the same timestamp, which the tablet's file manager and the analysis screen's file picker
-can both see:
+Press record and it saves three kinds of file, all named after the same timestamp. On Android
+10 or newer they are in the app's own Movies folder, and uninstalling the app deletes them. On
+older Android, if you allowed storage access, they are in a folder called `DroneInspection` at
+the top of the tablet's storage.
 
 | | |
 |---|---|

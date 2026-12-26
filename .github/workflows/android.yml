@@ -404,7 +404,10 @@ jobs:
           Version ${{ steps.version.outputs.name }}.
 
           Download **drone-inspection.apk** below. Copy it to the tablet, open it with the
-          file manager, and allow installs from that source when Android asks." || true
+          file manager, and allow installs from that source when Android asks.
+
+          Already have an older version? Copy your flights off the tablet first, then
+          uninstall it. Uninstalling can delete them." || true
 
           gh release upload latest drone-inspection.apk drone-inspection.zip --clobber
           # Only when the previous build exists to be packed with it.
